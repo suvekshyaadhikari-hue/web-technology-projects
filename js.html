@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <title>Js basic</title>
+    <style>
+        #box {
+            height: 200px;
+            width : 200px;
+            background-color: bisque;
+        }
+        function show_hide () {
+            var box = document.getElementById("Box");
+        If(box.style.display == "none") {
+            document.getElementById("box").style.display = "none";
+        }else{
+            document.getElementById("box").style.display = "block";
+        }
+        /*
+        .box {
+            height: 50px;
+            width: 50px;
+            background-color: rgb(243, 163, 237);
+            margin :3px;
+            display: inline-block;
+            border-radius:20% ;
+            line-height : 50px;
+            text-align: center;
+        }
+        .box:hover {
+        background-color: aqua;
+        cursor : pointer;
+        }
+    </style>
+    <script>
+        /*
+        function hide (){
+            document.getElementById("box").style.display = "none";
+        }
+         function show (){
+            document.getElementById("box").style.display = "block";
+        }
+            /*
+     var number = 1;
+    for (let i=1; i<=4; i++){
+        document.write("<div class = 'box-group'></div>");
+       
+       for (let j=1; j<=4; j++)
+        document.write("<div class ='box'> number </div>");
+    number++;
+       }
+document.write("</div>");
+        /*document.write("Hello");
+        document.write("from");
+        document.write("JS");
+
+        document.writeln("Hello");
+        document.writeln("from");
+        document.writeln("JS");
+        document.write("</pre>");
+
+        let a = 10;
+        if(a >= 10){
+            let a = 20;
+            document.write("value of a inside if = " + a );
+        }
+        document.write("<br>");
+        document.write(" value of a outside if = " + a);
+ document.write("<br>");
+
+       for (let i=1; i<=5; i++){
+        document.write(" i + <br>");
+       }
+        /*var grade = 'A';
+        switch(grade){
+            case 'A': 
+         document.write("90% and abov e");
+         break;
+         case 'B':
+         document.write("80% to 89%");
+         break;
+         case 'C':
+         document.write("70% to 79%");
+         break;
+        default:
+           document.write("Invalid Grade");
+   */
+        
+    </script>
+</head>
+<body>
+    <div  id = "box">
+</div>
+<button onclick ="hide()">hide the box</button>
+<button onclick ="show()">show the box</button>
+</body>
+</html>
