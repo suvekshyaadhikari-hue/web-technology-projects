@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>JS BASIC</title>
+        <style>
+            #green_box {
+                height:200px;
+                width:200px;
+                background-color:green;
+            }
+            
+            
+        </style>    
+        <script>
+           function hide_green_box() {
+            document.getElementById("green_box").style.display="none";
+           }
+           function show_green_box() {
+            document.getElementById("green_box").style.display="block";
+           }
+          
+        </script>
+    </head>
+    <body>
+        <div id = "green_box"></div>
+        <button onclick="hide_green_box()">Hide</button>
+        <button onclick ="show_green_box()">Show</button>
+    </body>
+</html>
+        
